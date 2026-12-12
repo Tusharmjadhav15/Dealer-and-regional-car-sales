@@ -33,8 +33,8 @@ A car dealership needs to monitor sales, average price and cars sold, both year-
 
 ## How to open
 1. Install Power BI Desktop.
-2. Open `dashboard/Car_Sales_Dashboard.pbix`.
-3. To refresh the data, point the data source to `data/Car_Sales.xlsx` under **Transform data > Data source settings**.
+2. Open `pro1.pbix`.
+3. To refresh the data, point the data source to `Car_Sales.xlsx` under **Transform data > Data source settings**.
 
 ## Tools
 Power BI, DAX, Excel
