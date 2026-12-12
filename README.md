@@ -7,12 +7,13 @@ An interactive dashboard that tracks dealer and regional car sales across 23,906
 ## Business requirement
 A car dealership needs to monitor sales, average price and cars sold, both year-to-date and month-to-date, and compare them with the previous year. The full brief is in [Problem_Statement.docx](Problem_Statement.docx).
 
-## Key results (2023 vs 2022)
-| Metric | 2023 | Change |
-|---|---|---|
-| Total sales | $371.19M | +23.59% |
-| Cars sold | 13,261 | +24.57% |
-| Average price | $27,991 | -0.79% |
+## Key results (2022 vs 2023)
+| Metric | 2022 | 2023 | Change |
+|---|---|---|---|
+| Total sales | $300.34M | $371.19M | +23.59% |
+| Cars sold | 10,645 | 13,261 | +24.57% |
+| Average price | $28,214 | $27,991 | -0.79% |
+
 
 ## Insights
 - Growth came from selling more cars, while the average price stayed almost flat.
